@@ -1,0 +1,188 @@
+:root {
+  /* ── Original palette ─────────────────────────── */
+  --makhi-cream: #f3ead8;
+  --makhi-cream-dark: #e8dcc8;
+  --makhi-brown: #6b4a35;
+  --makhi-brown-dark: #4f3628;
+  --makhi-brown-light: #8b6248;
+  --makhi-green: #3d7a52;
+  --makhi-green-dark: #2f6241;
+  --makhi-white: #fffdf9;
+  --makhi-border: #d9cbb8;
+  --makhi-text: #3f2d22;
+  --makhi-muted: #7a6558;
+
+  /* ── THE MAKHI APP COLOUR CODES ───────────────── */
+  --makhi-thee-brown: #4c2e23;      /* App Store Button & Username Icon  R76  G46  B35  */
+  --makhi-beige-cream: #eedec5;     /* Top Bar                           R238 G222 B197 */
+  --makhi-faded-rose-gold: #c39ca5; /* Browse Items Button               R195 G156 B165 */
+  --makhi-copper-beige: #d49a83;    /* Find Lenders Button               R212 G154 B131 */
+  --makhi-comforting-khaki: #ddcab8;/* Available                         R221 G202 B184 */
+}
+
+.makhi-screen {
+  background: var(--makhi-white);
+  color: var(--makhi-text);
+}
+
+.makhi-cream-panel {
+  background: var(--makhi-cream);
+}
+
+.makhi-card {
+  background: white;
+  border: 1px solid var(--makhi-border);
+  border-radius: 1rem;
+}
+
+.makhi-input {
+  width: 100%;
+  border: 1px solid var(--makhi-border);
+  border-radius: 0.75rem;
+  background: white;
+  padding: 0.9rem 1rem;
+  color: var(--makhi-text);
+}
+
+.makhi-input:focus {
+  outline: none;
+  border-color: var(--makhi-brown-light);
+  box-shadow: 0 0 0 3px rgba(107, 74, 53, 0.12);
+}
+
+.makhi-btn-primary {
+  background: var(--makhi-brown);
+  color: white;
+  border-radius: 0.75rem;
+  font-weight: 600;
+}
+
+.makhi-btn-primary:hover {
+  background: var(--makhi-brown-dark);
+}
+
+.makhi-btn-green {
+  background: white;
+  color: var(--makhi-green-dark);
+  border: 2px solid var(--makhi-green);
+  border-radius: 1rem;
+  font-weight: 600;
+}
+
+.makhi-btn-green:hover {
+  background: #f3faf5;
+}
+
+/* Browse Items button — Faded Rose Gold */
+.makhi-btn-browse {
+  background: var(--makhi-faded-rose-gold);
+  color: #3f2d22;
+  border: 2px solid rgba(0,0,0,0.08);
+  border-radius: 1rem;
+  font-weight: 600;
+}
+.makhi-btn-browse:hover {
+  background: #b58d96;
+  color: white;
+}
+
+/* Find Lenders button — Copper Beige */
+.makhi-btn-lenders {
+  background: var(--makhi-copper-beige);
+  color: #3f2d22;
+  border: 2px solid rgba(0,0,0,0.08);
+  border-radius: 1rem;
+  font-weight: 600;
+}
+.makhi-btn-lenders:hover {
+  background: #c0876e;
+  color: white;
+}
+
+.makhi-link {
+  color: var(--makhi-brown);
+  font-weight: 600;
+}
+
+.makhi-link:hover {
+  color: var(--makhi-brown-dark);
+}
+
+.makhi-admin-shell {
+  background: var(--makhi-white);
+}
+
+.makhi-admin-sidebar {
+  background: var(--makhi-brown-dark);
+  color: white;
+}
+
+.makhi-admin-nav-active {
+  background: var(--makhi-brown);
+  color: white;
+}
+
+.makhi-admin-nav-link {
+  color: #e8dcc8;
+}
+
+.makhi-admin-nav-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.makhi-admin-card {
+  background: white;
+  border: 1px solid var(--makhi-border);
+  border-radius: 1rem;
+}
+
+.makhi-admin-btn {
+  background: var(--makhi-brown);
+  color: white;
+  border-radius: 0.75rem;
+  font-weight: 600;
+}
+
+.makhi-admin-btn:hover {
+  background: var(--makhi-brown-dark);
+}
+
+.makhi-admin-filter-active {
+  background: var(--makhi-brown);
+  color: white;
+}
+
+.makhi-admin-page {
+  color: var(--makhi-text);
+}
+
+.makhi-admin-heading {
+  color: var(--makhi-text);
+}
+
+.makhi-admin-muted {
+  color: var(--makhi-muted);
+}
+
+.makhi-admin-panel {
+  background: white;
+  border: 1px solid var(--makhi-border);
+  border-radius: 1rem;
+}
+
+.makhi-admin-input {
+  border: 1px solid var(--makhi-border);
+  border-radius: 0.75rem;
+  background: white;
+  color: var(--makhi-text);
+}
+
+.makhi-admin-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(139, 98, 72, 0.25);
+}
+
+.makhi-admin-table-head {
+  background: rgba(243, 234, 216, 0.65);
+}

@@ -1,0 +1,14 @@
+node_modules/
+.env
+logs/
+
+# IDE
+.idea/
+.vscode/
+
+# Android cleanup
+android/build/
+android/build-tools/
+android/.gradle/
+android/.idea/
+android/local.properties

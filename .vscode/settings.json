@@ -1,0 +1,13 @@
+{
+    "deno.enable": true,
+    "deno.enablePaths": [
+        "supabase/functions"
+    ],
+    "appService.zipIgnorePattern": [
+        "node_modules{,/**}",
+        ".vscode{,/**}"
+    ],
+    "appService.defaultWebAppToDeploy": "/subscriptions/0f280c49-71f1-4183-afb5-d0c15b33b321/resourceGroups/Lengingandborring/providers/Microsoft.Web/sites/LandingandBorrowing",
+    "appService.deploySubpath": ".",
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
